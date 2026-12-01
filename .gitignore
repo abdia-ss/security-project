@@ -40,3 +40,9 @@ checkpoint_test/
 
 # Local credentials
 .env.*
+
+
+# Full dataset scan checkpoints
+outputs/scan_checkpoints/
+outputs/full_scan_results.csv
+SecurityProject-Windows.zip
