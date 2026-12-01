@@ -1,0 +1,125 @@
+artifact verification
+bridge configuration
+ca certificate rotation
+ca certificates
+cgroup usage confirmation
+cgroups usage should be verified
+container privilege restriction
+container restrictions should be enforced
+container sprawl avoidance
+container usage
+containerd socket permissions
+content trust
+cpu priority
+daemon-wide custom seccomp profile application
+daemon-wide custom seccomp profile is applied if appropriate
+daemon.json file ownership
+default seccomp profile is not disabled
+device exposure
+docker /etc/docker directory ownership
+docker /etc/docker directory permissions
+docker build process
+docker exec commands should not be used with the privileged option
+docker registry certificate file ownership
+docker registry certificate ownership
+docker secret management commands
+docker secrets management
+docker server certificate key file ownership
+docker server certificate key file permissions
+docker server certificate key permissions
+docker server certificate permissions
+docker service ownership set to root:root
+docker socket
+docker socket file ownership
+docker socket file permissions
+docker socket ownership
+docker swarm networking
+docker swarm overlay network encryption
+docker trust
+docker.directory ownership
+docker.directory permissions
+docker.service file permissions
+docker.service file permissions are appropriately set
+docker.socket file ownership
+docker.socket file permissions
+ensure devicemapper storage driver is not used
+ensure mount propagation mode is not set to shared
+ensure privileged ports are not mapped within containers
+ensure sensitive host system directories are not mounted on containers
+ensure sshd is not run within containers
+ensure that a user for the container has been created
+ensure that container health is checked at runtime
+ensure that container sprawl is avoided
+ensure that containers use only trusted base images
+ensure that cpu priority is set appropriately on containers
+ensure that docker commands always make use of the latest version of their image
+ensure that docker's default bridge "docker0" is not used
+ensure that host devices are not directly exposed to containers
+ensure that image sprawl is avoided
+ensure that incoming container traffic is bound to a specific host interface
+ensure that only needed ports are open on the container
+ensure that swarm services are bound to a specific host interface
+ensure that the 'on-failure' container restart policy is set to '5'
+ensure that the /etc/sysconfig/docker file ownership is set to root:root
+ensure that the container's root filesystem is mounted as read only
+ensure that the containerd socket file ownership is set to root:root
+ensure that the containerd socket file permissions are set to 660 or more restrictively
+ensure that the daemon.json file ownership is set to root:root
+ensure that the default ulimit is overwritten at runtime if needed
+ensure that the docker socket is not mounted inside any containers
+ensure that the host's ipc namespace is not shared
+ensure that the host's process namespace is not shared
+ensure that the host's user namespaces are not shared
+ensure that the host's uts namespace is not shared
+ensure that the minimum number of manager nodes have been created in a swarm
+ensure that the pids cgroup limit is used
+ensure that unnecessary packages are not installed in the container
+experimental features are not implemented in production
+experimental features not implemented in production
+healthcheck instructions
+host interface binding
+host network namespace
+host network namespace is not shared
+host process namespace
+host user namespaces
+image scanning & rebuild
+image sprawl avoidance
+image versioning
+ipc namespace
+live restore
+live restore enabled
+management plane traffic
+management plane traffic separation
+mount propagation mode
+network namespace sharing
+node certificates
+node certificates rotation
+on-failure restart policy
+ownership restriction
+pid cgroup limit
+privileged docker command restriction
+privileged ports
+registry certificate file ownership
+root filesystem read-only
+runtime health checks
+security
+security best practices
+security scanning & updates
+sensitive host system directories
+setuid/setgid permissions
+ssec profile disabled
+sshd is not run in containers
+swarm configuration
+swarm manager node count
+swarm mode
+swarm service binding
+the container should be restricted from acquiring additional privileges
+the docker.service file ownership is set to root:root
+tls ca certificate file permissions
+trusted base images
+ulimit overwrite
+user creation
+user root docker command restriction
+userland proxy disabled
+userland proxy is disabled
+uts namespace security

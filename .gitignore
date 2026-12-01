@@ -1,0 +1,42 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dockerfile dataset
+inputs/dockerfiles/
+inputs/dockerfiles_fast/
+inputs/dockerfiles.zip
+
+# Model files
+*.safetensors
+*.bin
+
+# Credentials
+.env
+*.token
+
+# Build files
+build/
+*.spec
+
+# VS Code settings
+.vscode/
+
+# Packaged executable
+dist/
+
+# Temporary checkpoints
+checkpoint_test/
+**/checkpoints/
+
+# Development backups
+*_backup.py
+
+# Local credentials
+.env.*

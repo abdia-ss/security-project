@@ -1,0 +1,143 @@
+artifact verification,Ensure all signed artifacts are validated
+auditing,Ensure auditing is configured for Docker files and directories - docker.sock
+auditing,Ensure auditing is configured for Docker files and directories - docker.socket
+bridge configuration,Ensure that Docker's default bridge "docker0" is not used
+ca certificate rotation,Ensure that CA certificates are rotated as appropriate
+ca certificates,Ensure that CA certificates are rotated as appropriate
+cgroup usage confirmation,Ensure that cgroup usage is confirmed
+cgroups usage should be verified,Ensure that cgroup usage is confirmed
+container privilege restriction,Ensure that the container is restricted from acquiring additional privileges
+container restrictions should be enforced,Ensure that docker exec commands are not used with the user=root option
+container sprawl avoidance,Ensure that container sprawl is avoided
+container usage,Ensure that containers use only trusted base images
+containerd socket permissions,Ensure that the Containerd socket file ownership is set to root:root
+content trust,Ensure Content trust for Docker is Enabled
+cpu priority,Ensure that CPU priority is set appropriately on containers
+daemon-wide custom seccomp profile application,Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+daemon-wide custom seccomp profile is applied if appropriate,Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+daemon.json file ownership,Ensure that the daemon.json file ownership is set to root:root
+default seccomp profile is not disabled,Ensure the default seccomp profile is not Disabled
+device exposure,Ensure that host devices are not directly exposed to containers
+docker /etc/docker directory ownership,Ensure that the /etc/docker directory ownership is set to root:root
+docker /etc/docker directory permissions,Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+docker build process,Ensure that COPY is used instead of ADD in Dockerfiles
+docker exec commands should not be used with the privileged option,Ensure that docker exec commands are not used with the privileged option
+docker registry certificate file ownership,Ensure that TLS CA certificate file ownership is set to root:root
+docker registry certificate ownership,Ensure that registry certificate file ownership is set to root:root
+docker secret management commands,Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+docker secrets management,Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster
+docker server certificate file permissions,Ensure that Docker server certificate file ownership is set to root:root
+docker server certificate file permissions,Ensure that TLS CA certificate file ownership is set to root:root
+docker server certificate file permissions,Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+docker server certificate key file ownership,Ensure that the Docker server certificate key file ownership is set to root:root
+docker server certificate key file permissions,Ensure that the Docker server certificate key file permissions are set to 400
+docker server certificate key permissions,Ensure that the Docker server certificate key file ownership is set to root:root
+docker server certificate permissions,Ensure that the Docker server certificate file permissions are set to 444 or more restrictively
+docker service ownership set to root:root,Ensure that the docker.service file ownership is set to root:root
+docker socket,Ensure that the Docker socket is not mounted inside any containers
+docker socket file ownership,Ensure that the Docker socket file ownership is set to root:docker
+docker socket file permissions,Ensure that the Docker socket file permissions are set to 660 or more restrictively
+docker socket ownership,Ensure that docker.socket file ownership is set to root:root
+docker socket permissions,Ensure that docker.socket file permissions are set to 644 or more restrictive
+docker socket permissions,Ensure that the Docker server certificate key file permissions are set to 400
+docker socket permissions,Ensure that the Docker socket file ownership is set to root:docker
+docker socket permissions,Ensure that the Docker socket file permissions are set to 660 or more restrictively
+docker swarm networking,Ensure that all Docker swarm overlay networks are encrypted
+docker swarm overlay network encryption,Ensure that all Docker swarm overlay networks are encrypted
+docker trust,Ensure Content trust for Docker is Enabled
+docker.directory ownership,Ensure that the /etc/docker directory ownership is set to root:root
+docker.directory permissions,Ensure that /etc/docker directory permissions are set to 755 or more restrictively
+docker.service file permissions,Ensure that docker.service file permissions are appropriately set
+docker.service file permissions are appropriately set,Ensure that docker.service file permissions are appropriately set
+docker.socket file ownership,Ensure that docker.socket file ownership is set to root:root
+docker.socket file permissions,Ensure that docker.socket file permissions are set to 644 or more restrictive
+ensure devicemapper storage driver is not used,Ensure devicemapper storage driver is not used
+ensure mount propagation mode is not set to shared,Ensure mount propagation mode is not set to shared
+ensure privileged ports are not mapped within containers,Ensure privileged ports are not mapped within containers
+ensure sensitive host system directories are not mounted on containers,Ensure sensitive host system directories are not mounted on containers
+ensure sshd is not run within containers,Ensure sshd is not run within containers
+ensure that a user for the container has been created,Ensure that a user for the container has been created
+ensure that container health is checked at runtime,Ensure that container health is checked at runtime
+ensure that container sprawl is avoided,Ensure that container sprawl is avoided
+ensure that containers use only trusted base images,Ensure that containers use only trusted base images
+ensure that cpu priority is set appropriately on containers,Ensure that CPU priority is set appropriately on containers
+ensure that docker commands always make use of the latest version of their image,Ensure that Docker commands always make use of the latest version of their image
+ensure that docker's default bridge "docker0" is not used,Ensure that Docker's default bridge "docker0" is not used
+ensure that host devices are not directly exposed to containers,Ensure that host devices are not directly exposed to containers
+ensure that image sprawl is avoided,Ensure that image sprawl is avoided
+ensure that incoming container traffic is bound to a specific host interface,Ensure that incoming container traffic is bound to a specific host interface
+ensure that only needed ports are open on the container,Ensure that only needed ports are open on the container
+ensure that swarm services are bound to a specific host interface,Ensure that swarm services are bound to a specific host interface
+ensure that the 'on-failure' container restart policy is set to '5',Ensure that the 'on-failure' container restart policy is set to '5'
+ensure that the /etc/sysconfig/docker file ownership is set to root:root,Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+ensure that the container's root filesystem is mounted as read only,Ensure that the container's root filesystem is mounted as read only
+ensure that the containerd socket file ownership is set to root:root,Ensure that the Containerd socket file ownership is set to root:root
+ensure that the containerd socket file permissions are set to 660 or more restrictively,Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+ensure that the daemon.json file ownership is set to root:root,Ensure that the daemon.json file ownership is set to root:root
+ensure that the default ulimit is overwritten at runtime if needed,Ensure that the default ulimit is overwritten at runtime if needed
+ensure that the docker socket is not mounted inside any containers,Ensure that the Docker socket is not mounted inside any containers
+ensure that the host's ipc namespace is not shared,Ensure that the host's IPC namespace is not shared
+ensure that the host's process namespace is not shared,Ensure that the host's process namespace is not shared
+ensure that the host's user namespaces are not shared,Ensure that the host's user namespaces are not shared
+ensure that the host's uts namespace is not shared,Ensure that the host's UTS namespace is not shared
+ensure that the minimum number of manager nodes have been created in a swarm,Ensure that the minimum number of manager nodes have been created in a swarm
+ensure that the pids cgroup limit is used,Ensure that the PIDs cgroup limit is used
+ensure that unnecessary packages are not installed in the container,Ensure that unnecessary packages are not installed in the container
+experimental features are not implemented in production,Ensure that experimental features are not implemented in production
+experimental features not implemented in production,Ensure that experimental features are not implemented in production
+healthcheck instructions,Ensure that HEALTHCHECK instructions have been added to container images
+host interface binding,Ensure that incoming container traffic is bound to a specific host interface
+host network namespace,Ensure that only needed ports are open on the container
+host network namespace is not shared,Ensure that the host's network namespace is not shared
+host process namespace,Ensure that the host's process namespace is not shared
+host user namespaces,Ensure that the host's user namespaces are not shared
+image scanning & rebuild,Ensure images are scanned and rebuilt to include security patches
+image sprawl avoidance,Ensure that image sprawl is avoided
+image versioning,Ensure that Docker commands always make use of the latest version of their image
+ipc namespace,Ensure that the host's IPC namespace is not shared
+live restore,Ensure live restore is enabled
+live restore enabled,Ensure live restore is enabled
+management plane traffic,Ensure that management plane traffic is separated from data plane traffic
+management plane traffic separation,Ensure that management plane traffic is separated from data plane traffic
+memory usage limits,Ensure that the host's network namespace is not shared
+memory usage limits,Ensure that the memory usage for containers is limited
+mount propagation mode,Ensure mount propagation mode is not set to shared
+network namespace sharing,Ensure that the memory usage for containers is limited
+node certificates,Ensure that node certificates are rotated as appropriate
+node certificates rotation,Ensure that node certificates are rotated as appropriate
+on-failure restart policy,Ensure that the 'on-failure' container restart policy is set to '5'
+ownership restriction,Ensure that the /etc/sysconfig/docker file ownership is set to root:root
+package management,Ensure only verified packages are installed
+package management,Ensure that unnecessary packages are not installed in the container
+pid cgroup limit,Ensure that the PIDs cgroup limit is used
+privileged docker command restriction,Ensure that docker exec commands are not used with the privileged option
+privileged ports,Ensure privileged ports are not mapped within containers
+registry certificate file ownership,Ensure that registry certificate file ownership is set to root:root
+root filesystem read-only,Ensure that the container's root filesystem is mounted as read only
+runtime health checks,Ensure that container health is checked at runtime
+security,Ensure all signed artifacts are validated
+security,Ensure only verified packages are installed
+security,Ensure secrets are not stored in Dockerfiles
+security,Ensure setuid and setgid permissions are removed
+security,Ensure that COPY is used instead of ADD in Dockerfiles
+security best practices,Ensure secrets are not stored in Dockerfiles
+security scanning & updates,Ensure images are scanned and rebuilt to include security patches
+sensitive host system directories,Ensure sensitive host system directories are not mounted on containers
+setuid/setgid permissions,Ensure setuid and setgid permissions are removed
+ssec profile disabled,Ensure the default seccomp profile is not Disabled
+sshd is not run in containers,Ensure sshd is not run within containers
+swarm configuration,Ensure swarm mode is not Enabled, if not needed
+swarm manager node count,Ensure that the minimum number of manager nodes have been created in a swarm
+swarm mode,Ensure swarm mode is not Enabled, if not needed
+swarm service binding,Ensure that swarm services are bound to a specific host interface
+the container should be restricted from acquiring additional privileges,Ensure that the container is restricted from acquiring additional privileges
+the docker.service file ownership is set to root:root,Ensure that the docker.service file ownership is set to root:root
+tls ca certificate file permissions,Ensure that Docker server certificate file ownership is set to root:root
+trusted base images,Ensure that a user for the container has been created
+ulimit overwrite,Ensure that the default ulimit is overwritten at runtime if needed
+update instructions,Ensure that HEALTHCHECK instructions have been added to container images
+user creation,Ensure that the Containerd socket file permissions are set to 660 or more restrictively
+user root docker command restriction,Ensure that docker exec commands are not used with the user=root option
+userland proxy disabled,Ensure Userland Proxy is Disabled
+userland proxy is disabled,Ensure Userland Proxy is Disabled
+uts namespace security,Ensure that the host's UTS namespace is not shared
