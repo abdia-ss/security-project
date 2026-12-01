@@ -1,0 +1,3 @@
+auditing,Ensure auditing is configured for Docker files and directories - docker.sock
+auditing,Ensure auditing is configured for Docker files and directories - docker.socket
+ensure devicemapper storage driver is not used,Ensure devicemapper storage driver is not used
