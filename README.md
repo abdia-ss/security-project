@@ -192,3 +192,21 @@ and testing:
 
 - Processing large datasets and running LLM inference can
   require considerable time and computing resources.
+
+## Final Comparison Results
+
+During testing, the LLM assigned different element names to identical security requirements across document versions. This resulted in more reported differences than expected.
+
+To resolve this issue, a normalization script was developed to assign consistent element names to identical requirements, using v0 as the initial reference. The original LLM-generated results were preserved.
+
+| Comparison | Element Differences | Requirement Differences |
+|---|---:|---:|
+| v0 vs v1 | 0 | 2 |
+| v0 vs v2 | 1 | 3 |
+| v1 vs v2 | 1 | 1 |
+| v1 vs v1 | 0 | 0 |
+| v2 vs v2 | 0 | 0 |
+
+The identified changes concern Docker socket auditing and the devicemapper storage driver. Neither has a directly applicable Hadolint rule in the implemented mapping.
+
+The normalized results are available in `outputs/final/`. Normalization is performed separately from the original LLM extraction and does not independently validate the semantic accuracy of every element classification.
