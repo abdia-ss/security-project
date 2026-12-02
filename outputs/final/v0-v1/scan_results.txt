@@ -1,0 +1,14 @@
+Full Dataset Scan Results
+
+Results: ../../clean_scan_results.zip
+Error log: ../../scan_errors.txt
+
+Hadolint configuration: All rules enabled
+Non-metadata files attempted: 397567
+Files processed without crashing: 397565
+Files causing internal errors: 2
+Aggregated violation records: 1207383
+
+The shared scan results apply to this comparison
+because all five comparisons use the same dataset
+and Hadolint rule configuration.

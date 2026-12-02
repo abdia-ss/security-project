@@ -2,7 +2,7 @@
 
 ## Team Members
 
-- Name: Abdias Salas, Brian Mai
+- Name: Abdias Salas, Bryan Mai
 - University Email: aes0233, blm0070
 
 ## Project Overview
@@ -210,3 +210,46 @@ To resolve this issue, a normalization script was developed to assign consistent
 The identified changes concern Docker socket auditing and the devicemapper storage driver. Neither has a directly applicable Hadolint rule in the implemented mapping.
 
 The normalized results are available in `outputs/final/`. Normalization is performed separately from the original LLM extraction and does not independently validate the semantic accuracy of every element classification.
+
+
+## Full Dataset Scan Results
+
+The complete Dockerfile archive was extracted and processed using Hadolint 2.15.1. The original archive contained 795,135 files, including 397,568 macOS metadata files. These metadata files were excluded from the final results.
+
+| Metric | Result |
+|---|---:|
+| Total extracted files | 795,135 |
+| Metadata files excluded | 397,568 |
+| Non-metadata files attempted | 397,567 |
+| Non-metadata files processed without crashing | 397,565 |
+| Files causing internal Hadolint errors | 2 |
+| Aggregated violation records | 1,207,383 |
+| Processing rate without crashes | 99.9995% |
+
+### Error Handling
+
+During the initial scan, Hadolint encountered an internal error associated with rule DL3000. The scanning script was modified to split failed batches into smaller batches, isolate problematic Dockerfiles, and record errors without terminating the entire scan.
+
+Previously completed batches were preserved through a checkpoint system, allowing execution to resume without repeating completed work.
+
+Two Dockerfiles caused internal Hadolint errors and were excluded from the violation results. These failures are documented in `outputs/scan_errors.txt`.
+
+### Final Results
+
+The cleaned scan results are available in `outputs/clean_scan_results.zip`. Extracting this archive produces a CSV containing the following columns:
+
+- FilePath
+- DefaultSeverity
+- RULEID
+- COUNT
+
+The uncompressed CSV is approximately 95.28 MiB, while the compressed archive is approximately 8.28 MiB.
+
+Processing a file without crashing does not necessarily indicate that the Dockerfile is syntactically valid or free of security violations.
+
+
+### Comparison Scenario Results
+
+All five final comparison scenarios (v0-v1, v0-v2, v1-v1, v1-v2, and v2-v2) use the complete Hadolint rule set. Therefore, a single full-dataset scan was used to produce the shared results rather than repeating five identical scans.
+
+Each comparison directory under `outputs/final/` contains its individual comparison results, Hadolint mapping, and a reference to the shared compressed CSV. This avoids unnecessary computation and duplicate storage while preserving the results for each comparison scenario.

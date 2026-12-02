@@ -56,15 +56,8 @@ total = len(files)
 print(f"Total files: {total}", flush=True)
 
 
-def process_batch(index):
 
-    batch = files[index:index + BATCH_SIZE]
-
-    output = checkpoint_dir / f"batch_{index:07d}.csv"
-
-    # Skip previously completed batches.
-    if output.exists():
-        return len(batch)
+def scan_files(batch):
 
     command = [
         str(executable),
@@ -80,10 +73,44 @@ def process_batch(index):
         errors="replace"
     )
 
-    if process.returncode != 0:
-        raise RuntimeError(process.stderr)
+    if process.returncode == 0:
+        return json.loads(process.stdout)
 
-    violations = json.loads(process.stdout)
+    # Split failed batches to isolate problematic files.
+    if len(batch) > 1:
+        middle = len(batch) // 2
+
+        return (
+            scan_files(batch[:middle])
+            + scan_files(batch[middle:])
+        )
+
+    # Record files that Hadolint cannot process.
+    error_file = checkpoint_dir / "scan_errors.txt"
+
+    with error_file.open("a", encoding="utf-8") as log:
+        log.write(batch[0] + "\n")
+        log.write(process.stderr + "\n\n")
+
+    print(
+        f"Skipped problematic file: {batch[0]}",
+        flush=True
+    )
+
+    return []
+
+
+def process_batch(index):
+
+    batch = files[index:index + BATCH_SIZE]
+
+    output = checkpoint_dir / f"batch_{index:07d}.csv"
+
+    # Skip previously completed batches.
+    if output.exists():
+        return len(batch)
+
+    violations = scan_files(batch)
 
     counts = Counter()
 
@@ -110,6 +137,7 @@ def process_batch(index):
     temporary.replace(output)
 
     return len(batch)
+
 
 
 completed = 0
